@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora — product analytics for small teams</title>
+<meta name="description" content="Aurora is a demo SaaS landing page built by Yousef Sameh: pricing toggle, animated stats, accessible FAQ.">
+<meta name="theme-color" content="#0a0912">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0912'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%238b7cff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<a class="back-pill" href="../../index.html">← Yousef's portfolio</a>
+
+<header class="nav" id="nav">
+  <div class="shell nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-dot" aria-hidden="true"></span>
+      aurora
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#product">Product</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost btn-sm" href="#pricing">Sign in</a>
+      <a class="btn btn-primary btn-sm" href="#pricing">Start free</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="pill"><span class="pill-dot" aria-hidden="true"></span> New: live funnels</p>
+        <h1>See what your product is <span class="grad">actually doing.</span></h1>
+        <p class="lede">
+          Aurora turns raw events into one clean dashboard your whole team can read.
+          No SQL, no data team, no three-week setup.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">Start free <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#product">See how it works</a>
+        </div>
+        <p class="micro">Free for 14 days · no card · cancel in one click</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="dash">
+          <div class="dash-top">
+            <span class="dash-dots"><i></i><i></i><i></i></span>
+            <span class="dash-title">Weekly active users</span>
+            <span class="dash-tag">Live</span>
+          </div>
+          <div class="dash-metrics">
+            <div><span class="dm-label">WAU</span><strong>18,402</strong><span class="dm-up">+12.4%</span></div>
+            <div><span class="dm-label">Retention</span><strong>64%</strong><span class="dm-up">+3.1%</span></div>
+          </div>
+          <svg class="dash-chart" viewBox="0 0 320 110" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#8b7cff" stop-opacity=".55"/>
+                <stop offset="100%" stop-color="#8b7cff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 88 L40 76 L80 80 L120 58 L160 64 L200 40 L240 46 L280 22 L320 14 L320 110 L0 110 Z" fill="url(#area)"/>
+            <path d="M0 88 L40 76 L80 80 L120 58 L160 64 L200 40 L240 46 L280 22 L320 14" fill="none" stroke="#8b7cff" stroke-width="2.5" stroke-linejoin="round"/>
+            <circle cx="320" cy="14" r="4" fill="#46e0b0"/>
+          </svg>
+          <div class="dash-bars">
+            <div><span>Landing</span><i style="--w:78%"></i></div>
+            <div><span>Pricing</span><i style="--w:56%"></i></div>
+            <div><span>Signup</span><i style="--w:34%"></i></div>
+          </div>
+        </div>
+        <div class="float-stat">
+          <span class="fs-label">Conversion</span>
+          <strong>7.8%</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- logos -->
+  <div class="logos">
+    <div class="shell">
+      <p class="logos-label">Trusted by product teams at</p>
+      <ul class="logos-row">
+        <li>Northwind</li>
+        <li>Kite</li>
+        <li>Lumen</li>
+        <li>Orbit</li>
+        <li>Pallo</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- features -->
+  <section class="section" id="product">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="eyebrow">Product</p>
+        <h2>Three screens, and you know<br>what to build next.</h2>
+      </div>
+
+      <div class="features">
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 19V5m0 14h16M8 15l3-4 3 3 4-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Live funnels</h3>
+          <p>Drop-off, step by step, updated every few seconds. See exactly where people leave.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Cohorts in a click</h3>
+          <p>Group users by signup week, plan or behaviour. Compare them without writing a query.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="12" r="2" fill="currentColor"/></svg>
+          </div>
+          <h3>Alerts that matter</h3>
+          <p>Get a Slack message when a metric moves more than you expected. Not every hour. When it moves.</p>
+        </article>
+        <article class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 14l2.5-3 2 2.2L16 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>One shared board</h3>
+          <p>Pin the four charts that matter and send one link. Everyone sees the same numbers.</p>
+        </article>
+      </div>
+
+      <div class="stats-band reveal">
+        <div class="stat"><strong data-count="18000" data-suffix="+">0</strong><span>events per minute, sustained</span></div>
+        <div class="stat"><strong data-count="64" data-suffix="%">0</strong><span>average week-4 retention</span></div>
+        <div class="stat"><strong data-count="12" data-suffix=" min">0</strong><span>from signup to first chart</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- pricing -->
+  <section class="section pricing" id="pricing">
+    <div class="shell">
+      <div class="section-head center reveal">
+        <p class="eyebrow">Pricing</p>
+        <h2>Simple plans, no surprises</h2>
+        <p class="section-sub">Switch to yearly and pay for ten months instead of twelve.</p>
+      </div>
+
+      <div class="billing-toggle" role="group" aria-label="Billing period">
+        <button type="button" class="toggle-btn is-active" data-period="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" class="toggle-btn" data-period="yearly" aria-pressed="false">Yearly <span class="save">−20%</span></button>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Starter</h3>
+          <p class="plan-for">For a first product and a small team.</p>
+          <p class="price"><span class="amount" data-monthly="0" data-yearly="0">$0</span><span class="per">forever</span></p>
+          <ul class="plan-list">
+            <li>1 project</li>
+            <li>50k events / month</li>
+            <li>7-day history</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#faq">Start free</a>
+        </article>
+
+        <article class="plan plan-featured reveal">
+          <span class="plan-badge">Most popular</span>
+          <h3>Team</h3>
+          <p class="plan-for">For teams shipping every week.</p>
+          <p class="price"><span class="amount" data-monthly="49" data-yearly="39">$49</span><span class="per" data-per-monthly="/ month" data-per-yearly="/ month, billed yearly">/ month</span></p>
+          <ul class="plan-list">
+            <li>Unlimited projects</li>
+            <li>2M events / month</li>
+            <li>12-month history</li>
+            <li>Slack alerts</li>
+            <li>Email support in a day</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#faq">Start 14-day trial</a>
+        </article>
+
+        <article class="plan reveal">
+          <h3>Scale</h3>
+          <p class="plan-for">For products past the first million events.</p>
+          <p class="price"><span class="amount" data-monthly="149" data-yearly="119">$149</span><span class="per" data-per-monthly="/ month" data-per-yearly="/ month, billed yearly">/ month</span></p>
+          <ul class="plan-list">
+            <li>Everything in Team</li>
+            <li>20M events / month</li>
+            <li>Unlimited history</li>
+            <li>SSO and audit log</li>
+            <li>Shared Slack channel</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#faq">Talk to us</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section class="section" id="faq">
+    <div class="shell faq-grid">
+      <div class="faq-head reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Questions people ask before signing up</h2>
+        <p class="section-sub">Still stuck? <a class="inline-link" href="#top">Send us a message</a> and a human answers.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary>How long does setup take?</summary>
+          <div class="faq-body"><p>One script tag or the npm package, then your first chart in about twelve minutes. If you already send events to another tool, our importer can pull the last 90 days.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need a data team?</summary>
+          <div class="faq-body"><p>No. Funnels, cohorts and retention are built as buttons. If you do have analysts, the SQL editor is there for them, and every chart can be exported.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>What happens after the trial?</summary>
+          <div class="faq-body"><p>Your account drops to Starter, which is free forever. Nothing is deleted and you keep your 7 most recent days of history.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>Is there an API?</summary>
+          <div class="faq-body"><p>There is a REST API and a small JavaScript SDK for sending events. This page is only the marketing front end: the product itself is not part of the demo.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta -->
+  <section class="cta">
+    <div class="shell cta-inner">
+      <h2>Your next release deserves<br>better numbers.</h2>
+      <a class="btn btn-primary btn-lg" href="#pricing">Start free <span aria-hidden="true">→</span></a>
+      <p class="micro">14 days · no card · cancel in one click</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <p><strong>aurora</strong> · a front-end demo page built by Yousef Sameh · HTML, CSS and JavaScript only</p>
+    <p class="footer-links"><a href="#product">Product</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="../../index.html">Portfolio</a></p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yousef Sameh · Frontend Developer &amp; Competitive Programmer</title>
+<meta name="description" content="Yousef Sameh · frontend developer and competitive programmer in Cairo, Egypt. Animated landing pages and small web apps built with HTML, CSS and JavaScript.">
+<meta name="theme-color" content="#F5F0E6">
+<meta property="og:title" content="Yousef Sameh · Frontend Developer">
+<meta property="og:description" content="Animated landing pages and small web apps. Built by hand in Cairo, Egypt.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315120E'/%3E%3Ctext x='32' y='44' font-family='Verdana,sans-serif' font-size='26' font-weight='bold' text-anchor='middle' fill='%23F5F0E6'%3EYS%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+<noscript><style>.reveal,.load-in{opacity:1 !important;transform:none !important}.hero-title .line>span{transform:none !important}</style></noscript>
+</head>
+<body>
+
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Yousef Sameh, back to top">
+      <span class="brand-mark" aria-hidden="true">YS</span>
+      <span class="brand-name">yousef<span class="brand-dot">.</span>sameh</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="btn btn-sm btn-ink magnetic" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#about" style="--i:0">About</a>
+    <a href="#skills" style="--i:1">Skills</a>
+    <a href="#work" style="--i:2">Work</a>
+    <a href="#contact" style="--i:3">Contact</a>
+  </nav>
+  <div class="mobile-menu-foot">
+    <a href="mailto:samehy784@gmail.com">samehy784@gmail.com</a>
+    <a href="tel:+201550770150">01550770150</a>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="grid-veil"></span>
+    </div>
+
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow load-in" style="--d:0.05s">
+          <span class="pulse" aria-hidden="true"></span>
+          Cairo, Egypt · open to freelance
+        </p>
+
+        <h1 class="hero-title" id="heroTitle">
+          <span class="line"><span style="--d:0.12s">Yousef</span></span>
+          <span class="line"><span style="--d:0.2s">Sameh<span class="title-dot">.</span></span></span>
+        </h1>
+
+        <p class="hero-role load-in" style="--d:0.5s">
+          <span class="role-static">Frontend developer &amp;</span>
+          <span class="rotator" id="rotator" aria-live="off">
+            <span class="rotator-word is-active">competitive programmer</span>
+            <span class="rotator-word">landing page builder</span>
+            <span class="rotator-word">animation nerd</span>
+          </span>
+        </p>
+
+        <p class="hero-lede load-in" style="--d:0.58s">
+          I build front-end interfaces that load fast, move well and look sharp on every screen.
+          Computer science student at Cairo University, ECPC competitor, and the kind of person who
+          hunts edge cases before they hunt him.
+        </p>
+
+        <div class="hero-actions load-in" style="--d:0.66s">
+          <a class="btn btn-ink magnetic" href="#work">
+            See the work
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost magnetic" href="mailto:samehy784@gmail.com">Hire me</a>
+        </div>
+
+        <ul class="hero-stats load-in" style="--d:0.74s">
+          <li><strong data-count="400" data-suffix="+">0</strong><span>submissions on Codeforces</span></li>
+          <li><strong>ECPC</strong><span>Egyptian Collegiate Programming Contest</span></li>
+          <li><strong>Cairo</strong><span>GMT+2 · remote friendly</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-art load-in" style="--d:0.35s">
+        <div class="portrait" id="portrait">
+          <div class="portrait-sheen" aria-hidden="true"></div>
+          <div class="portrait-photo">
+            <img src="assets/img/yousef-circle.jpg" width="488" height="488"
+                 alt="Yousef Sameh" fetchpriority="high" decoding="async">
+          </div>
+          <div class="portrait-caption">
+            <strong>Yousef Sameh</strong>
+            <span>Cairo, Egypt</span>
+          </div>
+          <div class="portrait-badge" aria-hidden="true">
+            <span class="badge-star">✳</span>
+            <span>open<br>to work</span>
+          </div>
+        </div>
+        <div class="chip chip-1" aria-hidden="true">C++</div>
+        <div class="chip chip-2" aria-hidden="true">React</div>
+        <div class="float-card" aria-hidden="true">
+          <code><span class="c-key">const</span> you = {<br>&nbsp;&nbsp;role: <span class="c-str">'frontend'</span>,<br>&nbsp;&nbsp;ships: <span class="c-str">'fast'</span><br>};</code>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+      scroll
+    </a>
+  </section>
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-set">
+        <span>Frontend development</span><i>✳</i>
+        <span>Landing pages</span><i>✳</i>
+        <span>C++ &amp; algorithms</span><i>✳</i>
+        <span>Motion design</span><i>✳</i>
+        <span>Responsive builds</span><i>✳</i>
+        <span>Codeforces</span><i>✳</i>
+      </span>
+      <span class="ticker-set">
+        <span>Frontend development</span><i>✳</i>
+        <span>Landing pages</span><i>✳</i>
+        <span>C++ &amp; algorithms</span><i>✳</i>
+        <span>Motion design</span><i>✳</i>
+        <span>Responsive builds</span><i>✳</i>
+        <span>Codeforces</span><i>✳</i>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <div class="about-head">
+        <p class="section-eyebrow reveal">01 · About</p>
+        <h2 class="section-title reveal" id="aboutTitle" style="--d:.05s">
+          I write the code<br>and I care how it <em>feels</em>.
+        </h2>
+
+        <div class="about-portrait reveal" style="--d:.14s">
+          <img src="assets/img/yousef-avatar.jpg" width="392" height="392"
+               alt="Yousef Sameh" loading="lazy" decoding="async">
+          <div>
+            <strong>Yousef Sameh</strong>
+            <span>Frontend developer · Cairo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-body">
+        <p class="reveal" style="--d:.1s">
+          I'm Yousef. I study computers and artificial intelligence at Cairo University, and I
+          build the front end of the web: the part people actually touch.
+        </p>
+        <p class="reveal" style="--d:.16s">
+          I came in through algorithms. Hundreds of submissions on Codeforces, mostly Div 3 and
+          Div 4 rounds, and I have competed at ECPC, the Egyptian Collegiate Programming Contest,
+          with my university team. That is where I learned to read a statement twice,
+          check the edges, and not trust the sample tests.
+        </p>
+        <p class="reveal" style="--d:.22s">
+          Now the work is interfaces. HTML, CSS and JavaScript by hand, React when a page needs
+          state, and motion with a job: a reveal that guides the eye, a hover that answers the
+          click, a transition that makes a page feel quick instead of jumpy.
+        </p>
+
+        <dl class="facts reveal" style="--d:.28s">
+          <div><dt>Based in</dt><dd>Cairo, Egypt</dd></div>
+          <div><dt>Studying</dt><dd>Computers &amp; AI, Cairo University<br><span class="fact-note">second year</span></dd></div>
+          <div><dt>Builds</dt><dd>Front-end: HTML, CSS, JavaScript, React</dd></div>
+          <div><dt>Competes</dt><dd>ECPC · Codeforces</dd></div>
+          <div><dt>Codeforces</dt><dd><a href="https://codeforces.com/profile/samehy784" target="_blank" rel="noopener">samehy784 ↗</a></dd></div>
+          <div><dt>Open to</dt><dd>Freelance work &amp; front-end roles</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="wrap quote-strip reveal">
+      <p>
+        <span class="quote-mark" aria-hidden="true">“</span>
+        Ship it small, ship it working, then make it beautiful.
+      </p>
+      <span class="quote-tag">how I work</span>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section skills" id="skills" aria-labelledby="skillsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow reveal">02 · Skills</p>
+          <h2 class="section-title reveal" id="skillsTitle" style="--d:.05s">What I work with</h2>
+        </div>
+        <p class="section-note reveal" style="--d:.1s">
+          An honest list: the things I use on real builds, not a wall of logos.
+        </p>
+      </div>
+
+      <div class="skill-grid">
+        <article class="skill-card reveal" style="--d:0s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 4h10v5H7zM7 15h10v5H7z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v6" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>C++ &amp; algorithms</h3>
+          <p>STL, sorting, binary search, two pointers, prefix sums, basic graphs and DP.</p>
+          <ul class="tags"><li>STL</li><li>Complexity</li><li>DP</li></ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.06s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M4 18V9m5 9V5m5 13v-7m5 7V7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Problem solving</h3>
+          <p>Daily Codeforces practice and ECPC with my university team. Careful reading, tested edges, fast debugging.</p>
+          <ul class="tags"><li>ECPC</li><li>Codeforces</li><li>Edge cases</li></ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.12s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M8 4H5v16h3M16 4h3v16h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M10 9l-2 3 2 3m4-6l2 3-2 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>HTML &amp; CSS</h3>
+          <p>Semantic markup, flex and grid, custom properties, responsive layout, keyframe animation.</p>
+          <ul class="tags"><li>Grid</li><li>Variables</li><li>Animation</li></ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:0s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.8"/><circle cx="6.5" cy="6.5" r=".9" fill="currentColor"/></svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p>DOM, events, fetch, IntersectionObserver, localStorage: small apps without a framework.</p>
+          <ul class="tags"><li>ES6</li><li>DOM</li><li>Async</li></ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.06s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="currentColor" stroke-width="1.6" transform="rotate(-60 12 12)"/></svg>
+          </div>
+          <h3>React</h3>
+          <p>Components, props, state and hooks. Vite builds, small apps, and extending an app someone else started.</p>
+          <ul class="tags"><li>Hooks</li><li>Vite</li><li>Components</li></ul>
+        </article>
+
+        <article class="skill-card reveal" style="--d:.12s">
+          <div class="skill-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Tooling</h3>
+          <p>Git and GitHub, Chrome DevTools, Lighthouse checks, testing on real phones.</p>
+          <ul class="tags"><li>Git</li><li>DevTools</li><li>Lighthouse</li></ul>
+        </article>
+      </div>
+
+      <div class="learning reveal">
+        <span class="learning-label">Currently learning</span>
+        <ul><li>React Router</li><li>TypeScript</li><li>Accessible animation</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section work" id="work" aria-labelledby="workTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="section-eyebrow reveal">03 · Work</p>
+          <h2 class="section-title reveal" id="workTitle" style="--d:.05s">Three things I built<br>to show what I can do</h2>
+        </div>
+        <p class="section-note reveal" style="--d:.1s">
+          Front-end builds I designed and coded myself. Not paid client projects. Open one and use it.
+        </p>
+      </div>
+
+      <div class="work-grid">
+        <article class="work-card reveal">
+          <a class="work-thumb" href="work/aurora/index.html" aria-label="Open the Aurora landing page demo">
+            <span class="thumb aurora-thumb" aria-hidden="true">
+              <span class="a-nav"><i></i><i></i><i></i></span>
+              <span class="a-title"></span>
+              <span class="a-sub"></span>
+              <span class="a-bars"><i></i><i></i><i></i><i></i></span>
+              <span class="a-glow"></span>
+            </span>
+            <span class="thumb-cta">Open demo <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="work-body">
+            <div class="work-top">
+              <span class="badge">Sample build</span>
+              <span class="work-year">2027</span>
+            </div>
+            <h3>Aurora · SaaS landing page</h3>
+            <p>Dark product page with a monthly/yearly pricing toggle, animated stats and an accessible FAQ accordion.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a class="work-link" href="work/aurora/index.html">View the page <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal" style="--d:.08s">
+          <a class="work-thumb" href="work/terrace/index.html" aria-label="Open the Terrace 27 restaurant page demo">
+            <span class="thumb terrace-thumb" aria-hidden="true">
+              <span class="t-sun"></span>
+              <span class="t-serif">Terrace 27</span>
+              <span class="t-line"></span>
+              <span class="t-line short"></span>
+              <span class="t-btn"></span>
+              <span class="t-leaf">✳</span>
+            </span>
+            <span class="thumb-cta">Open demo <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="work-body">
+            <div class="work-top">
+              <span class="badge">Sample build</span>
+              <span class="work-year">2027</span>
+            </div>
+            <h3>Terrace 27 · restaurant page</h3>
+            <p>Warm editorial layout with a sticky menu, a tabbed menu list and a reservation form that validates as you type.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>Forms</li></ul>
+            <a class="work-link" href="work/terrace/index.html">View the page <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="work-card reveal" style="--d:.16s">
+          <a class="work-thumb" href="work/hue/index.html" aria-label="Open the Hue Studio gradient tool demo">
+            <span class="thumb hue-thumb" aria-hidden="true">
+              <span class="h-gradient"></span>
+              <span class="h-panel"><i></i><i></i><i></i></span>
+              <span class="h-code"></span>
+            </span>
+            <span class="thumb-cta">Open demo <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="work-body">
+            <div class="work-top">
+              <span class="badge">Sample build</span>
+              <span class="work-year">2027</span>
+            </div>
+            <h3>Hue Studio · gradient tool</h3>
+            <p>A working little app: pick stops and angle, lock colours, copy the CSS, save palettes to the browser.</p>
+            <ul class="tags"><li>JavaScript</li><li>CSS</li><li>localStorage</li></ul>
+            <a class="work-link" href="work/hue/index.html">View the page <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-inner">
+      <p class="section-eyebrow reveal">04 · Contact</p>
+      <h2 class="contact-title reveal" id="contactTitle" style="--d:.05s">
+        Got a page that needs<br>to <em>move</em>?
+      </h2>
+      <p class="contact-lede reveal" style="--d:.1s">
+        Tell me what the page has to do and when you need it. I reply fast, and I'd rather ask
+        two good questions than guess.
+      </p>
+
+      <div class="contact-grid">
+        <a class="contact-card contact-card--wide reveal" href="mailto:samehy784@gmail.com" style="--d:0s">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">samehy784@gmail.com</span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <div class="contact-card reveal" style="--d:.06s">
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">01550770150</span>
+          <div class="contact-actions">
+            <a class="mini-link" href="tel:+201550770150">Call</a>
+            <button class="mini-link copy-btn" type="button" data-copy="01550770150">Copy number</button>
+          </div>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </div>
+        <a class="contact-card reveal" href="https://wa.me/201550770150" target="_blank" rel="noopener" style="--d:.1s">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">Message me</span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card reveal" href="https://www.instagram.com/loyal_yousef0/" target="_blank" rel="noopener" style="--d:.12s">
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@loyal_yousef0</span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="contact-card reveal" href="https://www.facebook.com/profile.php?id=61594351886620" target="_blank" rel="noopener" style="--d:.18s">
+          <span class="contact-label">Facebook</span>
+          <span class="contact-value">Yousef Sameh</span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <p class="contact-note reveal" style="--d:.24s">
+        Based in Cairo, Egypt · open to remote work anywhere · usually replies within a day
+      </p>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-left">
+      <span class="brand-mark" aria-hidden="true">YS</span>
+      <p>© <span id="year">2027</span> Yousef Sameh<br><span class="muted">Built by hand with HTML, CSS &amp; JavaScript.</span></p>
+    </div>
+    <a class="to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

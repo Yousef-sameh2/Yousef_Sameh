@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hue Studio — a small gradient tool</title>
+<meta name="description" content="Hue Studio is a working gradient tool built by Yousef Sameh: pick stops and angle, lock colours, copy the CSS, save palettes in the browser.">
+<meta name="theme-color" content="#0c0c11">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c0c11'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23ff4d1c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="back-pill" href="../../index.html">← Yousef's portfolio</a>
+
+<header class="bar">
+  <div class="bar-inner">
+    <a class="logo" href="#app">
+      <span class="logo-mark" aria-hidden="true"></span>
+      hue studio
+    </a>
+    <p class="bar-note">A working gradient tool · built by Yousef Sameh · runs entirely in your browser</p>
+    <div class="bar-keys" aria-hidden="true">
+      <span><kbd>space</kbd> shuffle</span>
+      <span><kbd>c</kbd> copy</span>
+    </div>
+  </div>
+</header>
+
+<main class="app" id="app">
+  <!-- preview -->
+  <section class="preview" aria-label="Gradient preview">
+    <div class="canvas" id="canvas">
+      <div class="canvas-type" aria-hidden="true">
+        <span class="canvas-big">Aa</span>
+        <span class="canvas-small">hue studio</span>
+      </div>
+      <div class="canvas-meta">
+        <span id="angleLabel">120°</span>
+        <span id="stopLabel">3 stops</span>
+      </div>
+    </div>
+
+    <div class="css-box">
+      <div class="css-head">
+        <span>CSS</span>
+        <button class="ghost-btn" type="button" id="copyBtn">Copy</button>
+      </div>
+      <code id="cssOut">background: linear-gradient(120deg, ...);</code>
+    </div>
+  </section>
+
+  <!-- controls -->
+  <aside class="controls" aria-label="Gradient controls">
+    <div class="control-block">
+      <div class="control-head">
+        <h2>Angle</h2>
+        <output id="angleValue" for="angle">120°</output>
+      </div>
+      <input class="range" type="range" id="angle" min="0" max="360" step="1" value="120" aria-label="Gradient angle in degrees">
+      <div class="angle-presets">
+        <button type="button" data-angle="0">0°</button>
+        <button type="button" data-angle="45">45°</button>
+        <button type="button" data-angle="90">90°</button>
+        <button type="button" data-angle="135">135°</button>
+        <button type="button" data-angle="180">180°</button>
+        <button type="button" data-angle="225">225°</button>
+      </div>
+    </div>
+
+    <div class="control-block">
+      <div class="control-head">
+        <h2>Colour stops</h2>
+        <button class="ghost-btn" type="button" id="addStop">+ Add</button>
+      </div>
+      <ul class="stops" id="stops"></ul>
+      <p class="hint">Click a swatch to change the colour. Drag the number to move it along the gradient.</p>
+    </div>
+
+    <div class="control-block">
+      <div class="control-head"><h2>Presets</h2></div>
+      <div class="presets" id="presets"></div>
+    </div>
+
+    <div class="control-block actions">
+      <button class="btn btn-primary" type="button" id="shuffleBtn">Shuffle <kbd>space</kbd></button>
+      <button class="btn" type="button" id="saveBtn">Save palette</button>
+    </div>
+
+    <div class="control-block">
+      <div class="control-head">
+        <h2>Saved</h2>
+        <span class="count" id="savedCount">0</span>
+      </div>
+      <ul class="saved" id="saved"></ul>
+      <p class="hint" id="savedEmpty">Nothing saved yet. Saved palettes stay in this browser.</p>
+    </div>
+  </aside>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
